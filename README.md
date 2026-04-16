@@ -1,11 +1,5 @@
 # Credit Risk Modeling – LendingClub (R)
 
-## 📌 Objective
-
-Develop a machine learning model to predict borrower default risk using LendingClub loan data and identify key drivers of default behavior.
-
----
-
 ## 📊 Dataset
 
 * Source: LendingClub (Kaggle)
